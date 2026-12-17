@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "author": "Vinamra Singh",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-vcc",
+      "id": "vcc",
+      "top": 40,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd",
+      "top": 40,
+      "left": 460,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_A",
+      "top": 120,
+      "left": 140,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_B",
+      "top": 210,
+      "left": 140,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_C",
+      "top": 300,
+      "left": 140,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 140,
+      "left": 340,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 120,
+      "left": 440,
+      "attrs": {
+        "color": "red"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "vcc:VCC",
+      "sw_A:2",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "vcc:VCC",
+      "sw_B:2",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw_A:3",
+      "sw_C:2",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw_B:3",
+      "sw_C:2",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw_C:1",
+      "r1:1",
+      "orange",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r1:2",
+      "led1:A",
+      "red",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "led1:C",
+      "gnd:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ]
+  ]
+}
