@@ -1,0 +1,9 @@
+{ "type": "board-tt-block-input", "id": "chip1", "top": 242.27, "left": 292.8, "attrs": { "verilogRole": "input" }},
+{ "type": "board-tt-block-output", "id": "chip2", "top": 290.27, "left": 792, "attrs": { "verilogRole": "output" }},
+
+
+https://wokwi.com/api/projects/YOUR_ID/verilog.
+replace YOUR_ID with your wokwi project ID that is generated from the WOKWI tool.
+
+NOTE : DONOT ALTER THIS FILE
+COPY THE FIRST 2 LINES TO THE PARTS SECTION IN DIAGRAM.JSON IN WOKWI TOOL AFTER YOU HAVE BUILT THE REQUIRED CIRCUIT
