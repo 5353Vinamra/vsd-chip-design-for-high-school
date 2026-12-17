@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "author": "Vinamra Singh",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-tt-block-input",
+      "id": "chip1",
+      "top": 242.27,
+      "left": 292.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "chip2",
+      "top": 290.27,
+      "left": 792,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or1",
+      "top": 80,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or2",
+      "top": 170,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "and1",
+      "top": 80,
+      "left": 680,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "chip1:IN0",
+      "or1:A",
+      "green",
+      []
+    ],
+    [
+      "chip1:IN1",
+      "or1:B",
+      "orange",
+      []
+    ],
+    [
+      "chip1:IN2",
+      "or2:A",
+      "green",
+      []
+    ],
+    [
+      "chip1:IN3",
+      "or2:B",
+      "orange",
+      []
+    ],
+    [
+      "or1:OUT",
+      "and1:A",
+      "green",
+      []
+    ],
+    [
+      "or2:OUT",
+      "and1:B",
+      "orange",
+      []
+    ],
+    [
+      "and1:OUT",
+      "chip2:OUT0",
+      "purple",
+      []
+    ]
+  ]
+}
