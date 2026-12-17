@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "author": "Vinamra Singh",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-tt-block-input",
+      "id": "chip1",
+      "top": 242.27,
+      "left": 292.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "chip2",
+      "top": 290.27,
+      "left": 792,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not1",
+      "top": 80,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not2",
+      "top": 170,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "and1",
+      "top": 80,
+      "left": 680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "and2",
+      "top": 170,
+      "left": 680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "and3",
+      "top": 260,
+      "left": 680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or1",
+      "top": 80,
+      "left": 820,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or2",
+      "top": 80,
+      "left": 960,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "chip1:IN1",
+      "not1:IN",
+      "blue",
+      []
+    ],
+    [
+      "chip1:IN2",
+      "not2:IN",
+      "blue",
+      []
+    ],
+    [
+      "not1:OUT",
+      "and1:A",
+      "green",
+      []
+    ],
+    [
+      "not2:OUT",
+      "and1:B",
+      "orange",
+      []
+    ],
+    [
+      "chip1:IN1",
+      "and2:A",
+      "green",
+      []
+    ],
+    [
+      "chip1:IN2",
+      "and2:B",
+      "orange",
+      []
+    ],
+    [
+      "chip1:IN0",
+      "and3:A",
+      "green",
+      []
+    ],
+    [
+      "chip1:IN1",
+      "and3:B",
+      "orange",
+      []
+    ],
+    [
+      "and1:OUT",
+      "or1:A",
+      "green",
+      []
+    ],
+    [
+      "and2:OUT",
+      "or1:B",
+      "orange",
+      []
+    ],
+    [
+      "or1:OUT",
+      "or2:A",
+      "green",
+      []
+    ],
+    [
+      "and3:OUT",
+      "or2:B",
+      "orange",
+      []
+    ],
+    [
+      "or2:OUT",
+      "chip2:OUT0",
+      "purple",
+      []
+    ]
+  ]
+}

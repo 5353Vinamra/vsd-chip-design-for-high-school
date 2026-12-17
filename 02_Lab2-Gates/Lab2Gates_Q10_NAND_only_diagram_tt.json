@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "author": "Vinamra Singh",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-tt-block-input",
+      "id": "chip1",
+      "top": 242.27,
+      "left": 292.8,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "chip2",
+      "top": 290.27,
+      "left": 792,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "nand1",
+      "top": 80,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "nand2",
+      "top": 260,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "nand3",
+      "top": 170,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "nand4",
+      "top": 170,
+      "left": 680,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nand-2",
+      "id": "nand5",
+      "top": 260,
+      "left": 680,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "chip1:IN0",
+      "nand1:A",
+      "green",
+      []
+    ],
+    [
+      "chip1:IN0",
+      "nand1:B",
+      "orange",
+      []
+    ],
+    [
+      "chip1:IN1",
+      "nand2:A",
+      "green",
+      []
+    ],
+    [
+      "chip1:IN1",
+      "nand2:B",
+      "orange",
+      []
+    ],
+    [
+      "chip1:IN0",
+      "nand3:A",
+      "green",
+      []
+    ],
+    [
+      "chip1:IN1",
+      "nand3:B",
+      "orange",
+      []
+    ],
+    [
+      "nand3:OUT",
+      "nand4:A",
+      "green",
+      []
+    ],
+    [
+      "nand3:OUT",
+      "nand4:B",
+      "orange",
+      []
+    ],
+    [
+      "nand1:OUT",
+      "nand5:A",
+      "green",
+      []
+    ],
+    [
+      "nand2:OUT",
+      "nand5:B",
+      "orange",
+      []
+    ],
+    [
+      "nand1:OUT",
+      "chip2:OUT0",
+      "purple",
+      []
+    ],
+    [
+      "nand4:OUT",
+      "chip2:OUT1",
+      "purple",
+      []
+    ],
+    [
+      "nand5:OUT",
+      "chip2:OUT2",
+      "purple",
+      []
+    ]
+  ]
+}

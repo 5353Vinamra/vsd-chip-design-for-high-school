@@ -1,0 +1,310 @@
+{
+  "version": 1,
+  "author": "Vinamra Singh",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-vcc",
+      "id": "vcc",
+      "top": 20,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd",
+      "top": 20,
+      "left": 120,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_A",
+      "top": 80,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-slide-switch",
+      "id": "sw_B",
+      "top": 170,
+      "left": 60,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "nor1",
+      "top": 80,
+      "left": 400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "nor2",
+      "top": 170,
+      "left": 400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "nor3",
+      "top": 170,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "nor4",
+      "top": 260,
+      "left": 400,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-nor-2",
+      "id": "nor5",
+      "top": 260,
+      "left": 540,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_NOT_A",
+      "top": 80,
+      "left": 720,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_NOT_A",
+      "top": 60,
+      "left": 820,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_A_AND_B",
+      "top": 180,
+      "left": 720,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_A_AND_B",
+      "top": 160,
+      "left": 820,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_A_OR_B",
+      "top": 280,
+      "left": 720,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_A_OR_B",
+      "top": 260,
+      "left": 820,
+      "attrs": {
+        "color": "yellow"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "sw_A:1",
+      "gnd:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw_A:3",
+      "vcc:VCC",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw_B:1",
+      "gnd:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw_B:3",
+      "vcc:VCC",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "sw_A:2",
+      "nor1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw_A:2",
+      "nor1:B",
+      "orange",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw_B:2",
+      "nor2:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw_B:2",
+      "nor2:B",
+      "orange",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "nor1:OUT",
+      "nor3:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "nor2:OUT",
+      "nor3:B",
+      "orange",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw_A:2",
+      "nor4:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw_B:2",
+      "nor4:B",
+      "orange",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "nor4:OUT",
+      "nor5:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "nor4:OUT",
+      "nor5:B",
+      "orange",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "nor1:OUT",
+      "r_NOT_A:1",
+      "purple",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r_NOT_A:2",
+      "led_NOT_A:A",
+      "purple",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "led_NOT_A:C",
+      "gnd:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "nor3:OUT",
+      "r_A_AND_B:1",
+      "purple",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r_A_AND_B:2",
+      "led_A_AND_B:A",
+      "purple",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "led_A_AND_B:C",
+      "gnd:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "nor5:OUT",
+      "r_A_OR_B:1",
+      "purple",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "r_A_OR_B:2",
+      "led_A_OR_B:A",
+      "purple",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "led_A_OR_B:C",
+      "gnd:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ]
+  ]
+}
